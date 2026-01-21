@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+    <!-- ...existing code... -->
+<head>
+    <!-- =================== METADATOS =================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cracked Arms — Noticias y servidores de Counter Strike 2">
+  <title>Cracked Arms</title>
+
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Pequeños estilos para validación y animación (puedes moverlos a css/styles.css) -->
+  <style>
+    .form-group { margin-bottom: .75rem; position: relative; }
+    .form-msg { font-size: .875rem; margin-top: .25rem; display:block; color:#c00; opacity: .95; }
+    .form-icon { position: absolute; right: 8px; top: 36px; font-weight:700; font-size:1.1rem; }
+    input.valid, textarea.valid { border-color: #28a745; box-shadow: 0 0 0 3px rgba(40,167,69,0.06); }
+    input.invalid, textarea.invalid { border-color: #dc3545; box-shadow: 0 0 0 3px rgba(220,53,69,0.06); }
+    .form-msg.success { color: #28a745; }
+    #charCount { font-size:.85rem; color:#666; display:inline-block; margin-left:.5rem; }
+    #confirmation {
+      position: fixed; left:50%; top:15%; transform:translateX(-50%); background:#111; color:#fff;
+      padding:1rem 1.25rem; border-radius:8px; box-shadow:0 8px 30px rgba(0,0,0,.5);
+      opacity:0; pointer-events:none; z-index:9999;
+    }
+    #confirmation.show { animation: pop .6s cubic-bezier(.2,.9,.3,1) forwards; pointer-events:auto; }
+    @keyframes pop { from { transform: translate(-50%, -10px) scale(.96); opacity:0 } to { transform: translate(-50%, 0) scale(1); opacity:1 } }
+  </style>
+</head>
+
+
+<body>
+  
+  <!-- Enlace de salto accesible -->
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- =================== HEADER =================== -->
+  <header>
+  <figure class="logo-container">
+    <!-- Logo SVG inline -->
+    
+      </svg>
+      <img src="img/Logo Cracked Arms.png" alt="" class="logo">
+      <figcaption>Comunidad de Counter Strike 2</figcaption>
+    
+    </figure>
+
+    <nav aria-label="Navegación principal" class="nav-desktop">
+      <ul class="nav-list">
+        <li><a href="#portada">Inicio</a></li>
+        <li><a href="#acerca">Acerca</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <button id="modoBtn" type="button" aria-pressed="false" title="Alternar modo claro/oscuro">🌙</button>
+
+    <!-- Botón hamburguesa (derecha) -->
+    <button id="menuIcon" class="menu-icon" aria-label="Abrir menú" aria-controls="navMenu" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <!-- Menú móvil deslizable desde la derecha -->
+    <nav id="navMenu" class="nav-menu" aria-hidden="true">
+      <button class="nav-close" aria-label="Cerrar menú">✖</button>
+      <ul>
+        <li><a href="#portada">Inicio</a></li>
+        <li><a href="#acerca">Acerca</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <head>
+    <meta charset="UTF-8">
+    <title>Chatbot Cloud SMR</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Bienvenido a Cracked Arms</h1>
+
+    <div id="chat-container">
+        <div class="message bot">
+            👋 ¡Hola! Soy tu asistente personal . ¿En qué puedo ayudarte?
+        </div>
+    </div>
+
+    <div id="input-container">
+        <input type="text" id="user-input" placeholder="Escribe tu pregunta...">
+        <button id="send-btn">Enviar</button>
+    </div>
+
+    <script src="script.js"></script>
+</header>
+
+  <!-- =================== CONTENIDO PRINCIPAL =================== -->
+  <main id="main">
+    <!-- PORTADA -->
+    <section id="portada" class="hero">
+      <h1>Bienvenido a Cracked Arms</h1>
+      <p>Tu fuente principal de noticias, torneos y contenido exclusivo sobre Counter Strike 2.</p>
+      <a href="#servicios" class="cta">Explorar Servicios</a>
+      <figure>
+        <img src="GIF/EQUIPO.gif" alt="Jugadores de Counter Strike 2 en acción" loading="lazy">
+      </figure>
+    </section>
+
+    
+    <!-- ACERCA DE -->
+    <section id="acerca">
+      <h2>Acerca de Nosotros</h2>
+      <img src="img/reectagulo team terro.png" alt="" class="logo">
+      <article>
+        <figure>
+          <img src="" loading="lazy">
+          <figcaption>El equipo de desarrollo detrás de Cracked Arms.</figcaption>
+        </figure>
+        <p>Somos una comunidad apasionada por Counter Strike 2, dedicada a ofrecer contenido de calidad, análisis de partidas y servidores de práctica.</p>
+      </article>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+      <h2>Servicios Destacados</h2>
+      <div class="servicios-grid">
+        <article class="card" data-category="servidores">
+          <h3>Servidores de práctica</h3>
+          <p>Entrena tus reflejos y estrategias con nuestros servidores dedicados 24/7.</p>
+        </article>
+        <article class="card" data-category="surf">
+          <h3>Modos personalizados</h3>
+          <p>Disfruta de modos SURF y BHOP con rankings semanales.</p>
+        </article>
+        <article class="card" data-category="coaching">
+          <h3>Coaching y análisis</h3>
+          <p>Entrenamientos personalizados con jugadores profesionales.</p>
+        </article>
+      </div>
+    </section>
+    <!-- ==================== SECCIÓN DINÁMICA CON JS ==================== -->
+<section id="armas" aria-labelledby="hArmas">
+  <h2 id="hArmas">Armas</h2>
+
+  <!-- Formulario para añadir armas -->
+  <form id="formArmas" class="form-js">
+    <input type="text" id="armaNombre" placeholder="Nombre del arma" required>
+    <input type="number" id="armaPrecio" placeholder="Precio" required>
+    <button type="submit">Añadir arma</button>
+  </form>
+
+  <!-- Filtro -->
+  <input type="text" id="filtroArmas" class="filtro" placeholder="Filtrar armas por nombre...">
+
+  <!-- Contenedor dinámico -->
+  <div id="listaArmas" class="lista-js"></div>
+</section>
+
+<!-- ==================== DATOS EXTERNOS JSON/FETCH ==================== -->
+<section id="externo" aria-labelledby="hExterno">
+  <section id="buscador-armas">
+    <h2>Buscador de Armas</h2>
+
+    <div id="buscador-controls" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+      <input type="text" id="searchInput" placeholder="Buscar por nombre o categoría..." />
+      <select id="categoryFilter">
+        <option value="">Todas las categorías</option>
+      </select>
+      <select id="priceFilter">
+        <option value="">Todos los precios</option>
+        <option value="lt500">Menos de $500</option>
+        <option value="500-1500">$500 - $1500</option>
+        <option value="gt1500">Más de $1500</option>
+      </select>
+      <button id="resetFilters" type="button">Limpiar filtros</button>
+    </div>
+
+    <!-- Resultados desde Data/data.json -->
+    <div id="listaArmasExternal" class="lista-js" aria-live="polite"></div>
+
+    <!-- Sección mercado: Compras / Ventas -->
+    <div id="market" class="market" aria-live="polite" style="margin-top:1rem;">
+      <div id="compras" style="margin-bottom:12px;">
+        <h3>Compras</h3>
+        <ul id="listaCompras"></ul>
+      </div>
+      <div id="ventas">
+        <h3>Ventas</h3>
+        <ul id="listaVentas"></ul>
+      </div>
+    </div>
+  </section>
+</section>
+
+
+    <!-- GALERÍA -->
+    <section id="galeria">
+      <h2>Galería de la Comunidad</h2>
+      <div class="galeria-grid">
+        <figure><img src="img/surf 1.png" alt="Captura 1 del juego"></figure>
+        <figure><img src="img/arma howl.png" alt="Captura 2 del juego"></figure>
+        <figure><img src="img/cuchillitos.png" alt="Captura 3 del juego"></figure>
+      </div>
+    </section>
+
+    <!-- TABLA DE PRECIOS -->
+    <section id="precios">
+      <h2>Tabla de Precios</h2>
+      <table>
+        <caption>Suscripciones a servicios de Cracked Arms</caption>
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Características</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Básico</td>
+            <td>Acceso a servidores públicos</td>
+            <td>Gratis</td>
+          </tr>
+          <tr>
+            <td>Pro</td>
+            <td>Servidores dedicados + Coaching</td>
+            <td>9.99 €/mes</td>
+          </tr>
+          <tr>
+            <td>Elite</td>
+            <td>Acceso total + eventos privados</td>
+            <td>19.99 €/mes</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MULTIMEDIA -->
+    <section id="multimedia">
+      <h2>Contenido Multimedia</h2>
+      <video controls>
+        <div class="media">
+      <label>Video de ejemplo:</label>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jq0Mp5ZscS4?si=d1iB3XWW5_ftRN-B" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    </div>
+    
+        Tu navegador no soporta video HTML5.
+      </video>
+      <audio controls>
+        <source src="audio/Voicy_CSGO Bomb planted.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio HTML5.
+      </audio>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="contact-form" action="#" method="post" novalidate>
+        <div class="form-group">
+          <label for="nombre">Nombre:</label>
+          <input id="nombre" type="text" name="nombre" required minlength="2" aria-describedby="nombre-msg">
+          <span class="form-icon" id="nombre-icon" aria-hidden="true"></span>
+          <span id="nombre-msg" class="form-msg" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo electrónico:</label>
+          <input id="email" type="email" name="email" required aria-describedby="email-msg">
+          <span class="form-icon" id="email-icon" aria-hidden="true"></span>
+          <span id="email-msg" class="form-msg" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required minlength="10" aria-describedby="mensaje-msg"></textarea>
+          <span id="charCount">0/500</span>
+          <span class="form-icon" id="mensaje-icon" aria-hidden="true"></span>
+          <span id="mensaje-msg" class="form-msg" aria-live="polite"></span>
+        </div>
+
+        <button id="submitBtn" type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- =================== FOOTER =================== -->
+  <footer>
+    <p>&copy; <span id="year"></span> Cracked Arms — Todos los derechos reservados.
+      <span id="fechaActual" aria-live="polite" style="margin-left:.5rem"></span>
+    </p>
+    <p>Síguenos en
+      <a href="https://twitter.com/" target="_blank" rel="noopener">Twitter</a>,
+      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>,
+      <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a>
+    </p>
+  </footer>
+  <!-- Mensaje de confirmación animado -->
+  <div id="confirmation" role="status" aria-live="polite"></div>
+
+  <script>
+    // Inserta año y fecha completa en el footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function insertarFechaFooter() {
+      const id = "fechaActual";
+      let el = document.getElementById(id);
+      const footer = document.querySelector("footer");
+      if (!el) {
+        el = document.createElement("span");
+        el.id = id;
+        el.setAttribute("aria-live", "polite");
+        el.style.marginLeft = ".5rem";
+        if (footer) {
+          const p = footer.querySelector("p");
+          if (p) p.appendChild(el); else footer.appendChild(el);
+        } else {
+          document.body.appendChild(el);
+        }
+      }
+
+      function actualizar() {
+        const ahora = new Date();
+        const opciones = { weekday: "long", day: "numeric", month: "long", year: "numeric" };
+        // Ej: "domingo, 9 de noviembre de 2025"
+        el.innerText = ahora.toLocaleDateString("es-ES", opciones);
+      }
+
+      actualizar();
+
+      // Programar actualización a la próxima medianoche y luego cada 24h
+      const ahora = new Date();
+      const manana = new Date(ahora.getFullYear(), ahora.getMonth(), ahora.getDate() + 1);
+      const msHastaMedianoche = manana - ahora;
+      setTimeout(() => {
+        actualizar();
+        setInterval(actualizar, 24 * 60 * 60 * 1000);
+      }, msHastaMedianoche);
+    }
+
+    insertarFechaFooter();
+  </script>
+  <!-- Script para año dinámico y validación sin recarga -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Elementos del formulario
+    const form = document.getElementById('contact-form');
+    const nombre = document.getElementById('nombre');
+    const email = document.getElementById('email');
+    const mensaje = document.getElementById('mensaje');
+    const charCount = document.getElementById('charCount');
+    const confirmation = document.getElementById('confirmation');
+
+    // Mensajes y iconos
+    const fields = [
+      { el: nombre, msg: document.getElementById('nombre-msg'), icon: document.getElementById('nombre-icon') },
+      { el: email, msg: document.getElementById('email-msg'), icon: document.getElementById('email-icon') },
+      { el: mensaje, msg: document.getElementById('mensaje-msg'), icon: document.getElementById('mensaje-icon') }
+    ];
+
+    // Prefill desde localStorage si existe
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedName = localStorage.getItem('cracked_nombre');
+      const savedEmail = localStorage.getItem('cracked_email');
+      if (savedName) nombre.value = savedName;
+      if (savedEmail) email.value = savedEmail;
+      updateCharCount();
+      // run initial lightweight validation for visual feedback
+      validateField(nombre);
+      validateField(email);
+      validateField(mensaje);
+    });
+
+    // Email regex simple
+    function isValidEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+
+    function setValid(el, msgEl, iconEl, message = '') {
+      el.classList.remove('invalid'); el.classList.add('valid');
+      msgEl.textContent = message; msgEl.classList.remove('error'); msgEl.classList.add('success');
+      iconEl.textContent = '✓';
+      iconEl.style.color = '#28a745';
+    }
+    function setInvalid(el, msgEl, iconEl, message) {
+      el.classList.remove('valid'); el.classList.add('invalid');
+      msgEl.textContent = message; msgEl.classList.remove('success'); msgEl.classList.add('error');
+      iconEl.textContent = '✖';
+      iconEl.style.color = '#dc3545';
+    }
+    function clearState(el, msgEl, iconEl) {
+      el.classList.remove('valid','invalid');
+      msgEl.textContent = '';
+      iconEl.textContent = '';
+    }
+
+    function validateField(el) {
+      const f = fields.find(x => x.el === el);
+      if (!f) return true;
+      const val = el.value.trim();
+      if (el === nombre) {
+        if (val.length === 0) { setInvalid(el, f.msg, f.icon, 'El nombre es obligatorio.'); return false; }
+        if (val.length < 2) { setInvalid(el, f.msg, f.icon, 'Introduce al menos 2 caracteres.'); return false; }
+        setValid(el, f.msg, f.icon, 'Nombre válido.'); return true;
+      }
+      if (el === email) {
+        if (val.length === 0) { setInvalid(el, f.msg, f.icon, 'El correo es obligatorio.'); return false; }
+        if (!isValidEmail(val)) { setInvalid(el, f.msg, f.icon, 'Formato de correo no válido.'); return false; }
+        setValid(el, f.msg, f.icon, 'Correo válido.'); return true;
+      }
+      if (el === mensaje) {
+        if (val.length === 0) { setInvalid(el, f.msg, f.icon, 'El mensaje es obligatorio.'); return false; }
+        if (val.length < 10) { setInvalid(el, f.msg, f.icon, 'Escribe al menos 10 caracteres.'); return false; }
+        setValid(el, f.msg, f.icon, 'Mensaje listo.'); return true;
+      }
+      return true;
+    }
+
+    // Eventos: validación en input/blur
+    [nombre, email, mensaje].forEach(el => {
+      el.addEventListener('input', () => {
+        validateField(el);
+        if (el === mensaje) updateCharCount();
+      });
+      el.addEventListener('blur', () => validateField(el));
+    });
+
+    // Contador de caracteres para textarea (límite 500 por ejemplo)
+    function updateCharCount(){
+      const max = 500;
+      const len = mensaje.value.length;
+      charCount.textContent = `${len}/${max}`;
+      if (len > max) {
+        charCount.style.color = '#dc3545';
+        mensaje.value = mensaje.value.slice(0, max);
+        charCount.textContent = `${max}/${max}`;
+      } else {
+        charCount.style.color = (len < 10 ? '#dc3545' : '#666');
+      }
+    }
+
+    // Manejar envío sin recargar
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let ok = true;
+      fields.forEach(f => { if (!validateField(f.el)) ok = false; });
+
+      if (!ok) {
+        // foco al primer campo inválido
+        const firstInvalid = fields.find(f => f.el.classList.contains('invalid'));
+        if (firstInvalid) firstInvalid.el.focus();
+        return;
+      }
+
+      // Guardar temporalmente en localStorage (opcional)
+      localStorage.setItem('cracked_nombre', nombre.value.trim());
+      localStorage.setItem('cracked_email', email.value.trim());
+
+      // Mostrar confirmación animada
+      confirmation.textContent = `Gracias ${nombre.value.trim() || ''}! Mensaje enviado correctamente.`;
+      confirmation.classList.add('show');
+
+      // limpiar mensaje y estados de inputs tras confirmación (mantener nombre/email si quieres)
+      setTimeout(() => {
+        confirmation.classList.remove('show');
+      }, 3500);
+
+      // Aquí podrías enviar por fetch a tu endpoint si existe.
+      // Simulación de éxito sin recarga:
+      mensaje.value = '';
+      updateCharCount();
+      validateField(mensaje);
+    });
+  </script>
+  <!-- antes de </body> añade/asegúrate de incluir el script -->
+  <script src="JavaScript/script.js" defer></script>
+  <script src="JavaScript/js/app.js"></script>
+
+</body>
+</html>

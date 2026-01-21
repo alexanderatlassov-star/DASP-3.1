@@ -1,0 +1,132 @@
+[
+  {
+    "nombre": "Glock-18",
+    "categoria": "Pistola",
+    "precio": 200
+  },
+  {
+    "nombre": "USP-S",
+    "categoria": "Pistola",
+    "precio": 200
+  },
+  {
+    "nombre": "Desert Eagle",
+    "categoria": "Pistola",
+    "precio": 700
+  },
+  {
+    "nombre": "P250",
+    "categoria": "Pistola",
+    "precio": 300
+  },
+  {
+    "nombre": "Five-SeveN",
+    "categoria": "Pistola",
+    "precio": 500
+  },
+  {
+    "nombre": "Tec-9",
+    "categoria": "Pistola",
+    "precio": 500
+  },
+  {
+    "nombre": "MAC-10",
+    "categoria": "Subfusil",
+    "precio": 1050
+  },
+  {
+    "nombre": "MP9",
+    "categoria": "Subfusil",
+    "precio": 1250
+  },
+  {
+    "nombre": "MP7",
+    "categoria": "Subfusil",
+    "precio": 1500
+  },
+  {
+    "nombre": "UMP-45",
+    "categoria": "Subfusil",
+    "precio": 1200
+  },
+  {
+    "nombre": "P90",
+    "categoria": "Subfusil",
+    "precio": 2350
+  },
+  {
+    "nombre": "Nova",
+    "categoria": "Escopeta",
+    "precio": 1050
+  },
+  {
+    "nombre": "XM1014",
+    "categoria": "Escopeta",
+    "precio": 2000
+  },
+  {
+    "nombre": "Sawed-Off",
+    "categoria": "Escopeta",
+    "precio": 1200
+  },
+  {
+    "nombre": "MAG-7",
+    "categoria": "Escopeta",
+    "precio": 1300
+  },
+  {
+    "nombre": "Galil AR",
+    "categoria": "Rifle",
+    "precio": 1800
+  },
+  {
+    "nombre": "FAMAS",
+    "categoria": "Rifle",
+    "precio": 2050
+  },
+  {
+    "nombre": "AK-47",
+    "categoria": "Rifle",
+    "precio": 2700
+  },
+  {
+    "nombre": "M4A4",
+    "categoria": "Rifle",
+    "precio": 3100
+  },
+  {
+    "nombre": "M4A1-S",
+    "categoria": "Rifle",
+    "precio": 2900
+  },
+  {
+    "nombre": "SSG 08",
+    "categoria": "Francotirador",
+    "precio": 1700
+  },
+  {
+    "nombre": "AWP",
+    "categoria": "Francotirador",
+    "precio": 4750
+  },
+  {
+    "nombre": "SCAR-20",
+    "categoria": "Francotirador",
+    "precio": 5000
+  },
+  {
+    "nombre": "G3SG1",
+    "categoria": "Francotirador",
+    "precio": 5000
+  },
+  {
+    "nombre": "M249",
+    "categoria": "Ametralladora",
+    "precio": 5200
+  },
+  {
+    "nombre": "Negev",
+    "categoria": "Ametralladora",
+    "precio": 1700
+  }
+]
